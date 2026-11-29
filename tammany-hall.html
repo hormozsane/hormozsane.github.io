@@ -21,6 +21,7 @@
 <link rel="alternate" hreflang="en" href="https://hormozsane.github.io/tammany-hall.html?lang=en">
 <link rel="alternate" hreflang="fa" href="https://hormozsane.github.io/tammany-hall.html?lang=fa">
 <link rel="alternate" hreflang="x-default" href="https://hormozsane.github.io/tammany-hall.html?lang=en">
+
 <style>
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;background:#24170f;color:#f3ead7;font-family:Georgia,"Times New Roman",serif}
@@ -35,31 +36,72 @@ body{overflow-x:hidden}
 .section{padding:15px 20px 17px;border-right:2px solid rgba(210,174,73,.7);background:rgba(0,0,0,.19)}
 .section h2{font:600 21px/1.7 Tahoma,Arial,sans-serif;text-align:right;margin:0 0 5px;color:#f3ead7}
 .section p{font:16px/1.9 Tahoma,Arial,sans-serif;text-align:right;margin:0;color:rgba(243,234,215,.92)}
-.downloadLink{display:inline-block;margin-top:12px;padding:5px 13px;border:1px solid rgba(210,174,73,.65);color:#e5c66d;text-decoration:none;font:14px/1.8 Tahoma,Arial,sans-serif}
-.downloadLink:hover{background:rgba(210,174,73,.12);color:#f3ead7}
+.downloadLink{display:inline-block;margin-top:8px;color:#d2ae49;font:600 15px/1.8 Tahoma,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px}
+.downloadLink:hover{color:#f3ead7}
 .aboutControls{position:fixed;z-index:10;top:18px;left:24px;display:flex;gap:14px;align-items:center;font:13px Tahoma,sans-serif;text-shadow:0 2px 8px #000}
 .aboutControls a,.aboutControls button{color:#f3ead7;background:rgba(0,0,0,.3);border:1px solid rgba(220,195,160,.45);padding:8px 11px;text-decoration:none;cursor:pointer}
 .aboutControls a:hover,.aboutControls button:hover{color:#d2ae49}
 .footer{position:relative;z-index:3;margin-top:-45px;padding:0 0 12px;text-align:center;font:13px Georgia,"Times New Roman",serif;letter-spacing:.6px;color:rgba(235,220,195,.94);text-shadow:0 1px 5px #000;pointer-events:none}
-@media(max-width:650px){.aboutScroll{margin-right:4vw;width:92vw;padding:100px 5vw 80px;font-size:16px}.aboutScroll h1{font-size:40px}.aboutControls{left:10px;top:10px;gap:6px}.aboutControls a,.aboutControls button{padding:7px 8px;font-size:12px}.section{padding:12px 14px}.section h2{font-size:18px}.section p{font-size:14px}}
+@media(max-width:650px){
+.aboutScroll{margin-right:4vw;width:92vw;padding:100px 5vw 80px;font-size:16px}
+.aboutScroll h1{font-size:40px}
+.aboutControls{left:10px;top:10px;gap:6px}
+.aboutControls a,.aboutControls button{padding:7px 8px;font-size:12px}
+.section{padding:12px 14px}
+.section h2{font-size:18px}
+.section p{font-size:14px}
+}
 </style>
+
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"Tammany Hall | Hormoz Sane","url":"https://hormozsane.github.io/tammany-hall.html","inLanguage":["en","fa"],"isPartOf":{"@type":"WebSite","url":"https://hormozsane.github.io/","name":"Hormoz Sane | هرمز صانع"},"about":{"@type":"Thing","name":"Tammany Hall board game"}}
 </script>
 </head>
+
 <body>
 <main id="page"></main>
+
 <script>
 let lang=new URLSearchParams(location.search).get("lang")==="fa"?"fa":"en";
+
 const content={
-en:{title:"Tammany Hall",home:"← Home",sections:[["Download Solo Version (Cards)","Download the card files for the solo version."],["Download Solo Game Rules","Download the rules for the solo version."],["History of Tammany Hall","The background and history of Tammany Hall."],["About the Tammany Hall Board Game and Its Designers","An introduction to the original board game, its designers, and its publishers."]],copyright:"All Rights Reserved"},
-fa:{title:"تامنی هال",home:"← بازگشت به وب‌سایت",sections:[["دانلود نسخهٔ سولو (کارت‌ها)","دریافت فایل کارت‌های نسخهٔ سولو."],["دانلود قوانین بازی سولو","دریافت فایل قوانین نسخهٔ سولو."],["تاریخچهٔ Tammany Hall","پیشینه و تاریخچهٔ تامنی هال."],["دربارهٔ بازی رومیزی Tammany Hall و سازندگان آن","معرفی بازی اصلی، طراحان و ناشران آن."]],copyright:"کلیه حقوق محفوظ است"}
+en:{
+title:"Tammany Hall",
+home:"← Home",
+sections:[
+["Download Solo Version (Cards)","Download the card files for the solo version.","assets/tammany-hall-solo-cards-en.pdf","Download English Solo Cards"],
+["Download Solo Game Rules","Download the rules for the solo version.","assets/tammany-hall-rules.pdf","Download Solo Game Rules"],
+["History of Tammany Hall","The background and history of Tammany Hall."],
+["About the Tammany Hall Board Game and Its Designers","An introduction to the original board game, its designers, and its publishers."]
+],
+copyright:"All Rights Reserved"
+},
+
+fa:{
+title:"تامنی هال",
+home:"← بازگشت به وب‌سایت",
+sections:[
+["دانلود نسخهٔ سولو (کارت‌ها)","دریافت فایل کارت‌های نسخهٔ سولو.","assets/tammany-hall-solo-cards-en.pdf","دانلود کارت‌های انگلیسی نسخهٔ سولو"],
+["دانلود قوانین بازی سولو","دریافت فایل قوانین نسخهٔ سولو.","assets/tammany-hall-rules.pdf","دانلود قوانین بازی سولو"],
+["تاریخچهٔ Tammany Hall","پیشینه و تاریخچهٔ تامنی هال."],
+["دربارهٔ بازی رومیزی Tammany Hall و سازندگان آن","معرفی بازی اصلی، طراحان و ناشران آن."]
+],
+copyright:"کلیه حقوق محفوظ است"
+}
 };
+
 function renderPage(){
 const c=content[lang];
-document.documentElement.lang=lang;document.documentElement.dir=lang==="fa"?"rtl":"ltr";
+
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==="fa"?"rtl":"ltr";
+
 document.title=lang==="en"?"Tammany Hall | Hormoz Sane":"تامنی هال | هرمز صانع";
-const description=lang==="en"?"A solo board-game project and historical notes on Tammany Hall by Hormoz Sane.":"پروژهٔ نسخهٔ سولو و مطالبی دربارهٔ پیشینهٔ تامنی هال از هرمز صانع.";
+
+const description=lang==="en"
+?"A solo board-game project and historical notes on Tammany Hall by Hormoz Sane."
+:"پروژهٔ نسخهٔ سولو و مطالبی دربارهٔ پیشینهٔ تامنی هال از هرمز صانع.";
+
 document.querySelector('meta[name="description"]').content=description;
 document.querySelector('meta[property="og:title"]').content=document.title;
 document.querySelector('meta[property="og:description"]').content=description;
@@ -69,9 +111,45 @@ document.querySelector('meta[property="og:locale:alternate"]').content=lang==="f
 document.querySelector('meta[name="twitter:title"]').content=document.title;
 document.querySelector('meta[name="twitter:description"]').content=description;
 document.querySelector('link[rel="canonical"]').href="https://hormozsane.github.io/tammany-hall.html?lang="+lang;
-document.getElementById("page").innerHTML=`<div class="aboutControls"><a href="index.html${lang==="fa"?"?lang=fa":""}">${c.home}</a><button type="button" onclick="setLang('fa')">فارسی</button><button type="button" onclick="setLang('en')">English</button></div><section class="aboutPage"><div class="aboutOverlay"></div><div class="aboutScroll"><h1>${c.title}</h1><div class="mark"></div><div class="sections">${c.sections.map((s,i)=>`<section class="section"><h2>${s[0]}</h2><p>${s[1]}</p>${i===1?`<a class="downloadLink" href="assets/tammany-hall-rules.pdf" target="_blank" rel="noopener">${lang==="fa"?"مشاهده و دریافت فایل قوانین (PDF)":"View and download rules (PDF)"}</a>`:""}</section>`).join("")}</div></div></section><footer class="footer">© 2026 Hormoz Sane — ${c.copyright}</footer>`;
+
+document.getElementById("page").innerHTML=`
+<div class="aboutControls">
+<a href="index.html${lang==="fa"?"?lang=fa":""}">${c.home}</a>
+<button type="button" onclick="setLang('fa')">فارسی</button>
+<button type="button" onclick="setLang('en')">English</button>
+</div>
+
+<section class="aboutPage">
+<div class="aboutOverlay"></div>
+<div class="aboutScroll">
+<h1>${c.title}</h1>
+<div class="mark"></div>
+
+<div class="sections">
+${c.sections.map(s=>`
+<section class="section">
+<h2>${s[0]}</h2>
+<p>${s[1]}</p>
+${s[2]?`<a class="downloadLink" href="${s[2]}" target="_blank" rel="noopener">${s[3]}</a>`:""}
+</section>
+`).join("")}
+</div>
+
+</div>
+</section>
+
+<footer class="footer">© 2026 Hormoz Sane — ${c.copyright}</footer>
+`;
 }
-function setLang(next){lang=next;const u=new URL(location.href);u.searchParams.set("lang",lang);history.replaceState(null,"",u.pathname+u.search);renderPage()}
+
+function setLang(next){
+lang=next;
+const u=new URL(location.href);
+u.searchParams.set("lang",lang);
+history.replaceState(null,"",u.pathname+u.search);
+renderPage();
+}
+
 renderPage();
 </script>
 </body>
