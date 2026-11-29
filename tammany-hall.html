@@ -35,6 +35,8 @@ body{overflow-x:hidden}
 .section{padding:15px 20px 17px;border-right:2px solid rgba(210,174,73,.7);background:rgba(0,0,0,.19)}
 .section h2{font:600 21px/1.7 Tahoma,Arial,sans-serif;text-align:right;margin:0 0 5px;color:#f3ead7}
 .section p{font:16px/1.9 Tahoma,Arial,sans-serif;text-align:right;margin:0;color:rgba(243,234,215,.92)}
+.downloadLink{display:inline-block;margin-top:12px;padding:5px 13px;border:1px solid rgba(210,174,73,.65);color:#e5c66d;text-decoration:none;font:14px/1.8 Tahoma,Arial,sans-serif}
+.downloadLink:hover{background:rgba(210,174,73,.12);color:#f3ead7}
 .aboutControls{position:fixed;z-index:10;top:18px;left:24px;display:flex;gap:14px;align-items:center;font:13px Tahoma,sans-serif;text-shadow:0 2px 8px #000}
 .aboutControls a,.aboutControls button{color:#f3ead7;background:rgba(0,0,0,.3);border:1px solid rgba(220,195,160,.45);padding:8px 11px;text-decoration:none;cursor:pointer}
 .aboutControls a:hover,.aboutControls button:hover{color:#d2ae49}
@@ -67,7 +69,7 @@ document.querySelector('meta[property="og:locale:alternate"]').content=lang==="f
 document.querySelector('meta[name="twitter:title"]').content=document.title;
 document.querySelector('meta[name="twitter:description"]').content=description;
 document.querySelector('link[rel="canonical"]').href="https://hormozsane.github.io/tammany-hall.html?lang="+lang;
-document.getElementById("page").innerHTML=`<div class="aboutControls"><a href="index.html${lang==="fa"?"?lang=fa":""}">${c.home}</a><button type="button" onclick="setLang('fa')">فارسی</button><button type="button" onclick="setLang('en')">English</button></div><section class="aboutPage"><div class="aboutOverlay"></div><div class="aboutScroll"><h1>${c.title}</h1><div class="mark"></div><div class="sections">${c.sections.map(s=>`<section class="section"><h2>${s[0]}</h2><p>${s[1]}</p></section>`).join("")}</div></div></section><footer class="footer">© 2026 Hormoz Sane — ${c.copyright}</footer>`;
+document.getElementById("page").innerHTML=`<div class="aboutControls"><a href="index.html${lang==="fa"?"?lang=fa":""}">${c.home}</a><button type="button" onclick="setLang('fa')">فارسی</button><button type="button" onclick="setLang('en')">English</button></div><section class="aboutPage"><div class="aboutOverlay"></div><div class="aboutScroll"><h1>${c.title}</h1><div class="mark"></div><div class="sections">${c.sections.map((s,i)=>`<section class="section"><h2>${s[0]}</h2><p>${s[1]}</p>${i===1?`<a class="downloadLink" href="assets/tammany-hall-rules.pdf" target="_blank" rel="noopener">${lang==="fa"?"مشاهده و دریافت فایل قوانین (PDF)":"View and download rules (PDF)"}</a>`:""}</section>`).join("")}</div></div></section><footer class="footer">© 2026 Hormoz Sane — ${c.copyright}</footer>`;
 }
 function setLang(next){lang=next;const u=new URL(location.href);u.searchParams.set("lang",lang);history.replaceState(null,"",u.pathname+u.search);renderPage()}
 renderPage();
