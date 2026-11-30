@@ -36,11 +36,13 @@ body{overflow-x:hidden}
 .topicLinks{display:flex;flex-direction:column;align-items:stretch;gap:11px;width:min(100%,430px);margin:0 0 0 auto;text-align:right;font:16px/1.7 Tahoma,Arial,sans-serif}
 .topicLinks a{display:block;color:#edcf70;background:rgba(0,0,0,.30);border:1px solid rgba(237,207,112,.82);padding:9px 14px;text-decoration:none;text-shadow:0 2px 8px #000;transition:background .2s ease,color .2s ease}
 .topicLinks a:hover{background:rgba(210,174,73,.14);color:#f3ead7}
-.topicLinks.fa a{color:#ffe28a;background:rgba(0,0,0,.43);border-color:rgba(255,226,138,.92);text-shadow:0 2px 9px #000,0 0 2px #000}
-.topicLinks.fa a:hover{color:#fff0bd;background:rgba(210,174,73,.22)}
-.topicLinks .projectImageLink{padding:5px;background:rgba(0,0,0,.42);line-height:0}
+/* Persian links: stronger mustard contrast and weight, without changing English */
+.topicLinks.fa a{color:#ffe28a;font-weight:700;background:rgba(0,0,0,.46);border:1px solid rgba(255,226,138,.96);text-shadow:0 2px 9px #000,0 0 2px #000}
+.topicLinks.fa a:hover{background:rgba(210,174,73,.24);color:#fff3c8}
+.topicLinks .projectImageLink{padding:5px;background:rgba(0,0,0,.42);border:1px solid rgba(237,207,112,.82)}
 .topicLinks .projectImageLink:hover{background:rgba(210,174,73,.2)}
-.topicLinks .projectImage{display:block;width:100%;height:auto;max-height:230px;object-fit:contain}
+.topicLinks .projectImage{display:block;width:100%;height:auto;max-height:230px;object-fit:contain;padding:0;margin:0}
+
 .aboutControls{position:fixed;z-index:10;top:18px;left:24px;display:flex;gap:14px;align-items:center;font:13px Tahoma,sans-serif;text-shadow:0 2px 8px #000}
 .aboutControls a,.aboutControls button{color:#f3ead7;background:rgba(0,0,0,.3);border:1px solid rgba(220,195,160,.45);padding:8px 11px;text-decoration:none;cursor:pointer}
 .aboutControls a:hover,.aboutControls button:hover{color:#d2ae49}
