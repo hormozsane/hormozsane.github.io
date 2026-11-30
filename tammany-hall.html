@@ -19,17 +19,19 @@
 <link rel="canonical" href="https://hormozsane.github.io/tammany-hall.html">
 <style>
 *{box-sizing:border-box}
-html,body{margin:0;min-height:100%;background:#e7e7e4;color:#f3ead7;font-family:Georgia,"Times New Roman",serif}
+html,body{margin:0;min-height:100%;background:#eadcc9;color:#2d241d;font-family:Georgia,"Times New Roman",serif}
 body{overflow-x:hidden}
-.aboutPage{min-height:100vh;position:relative;color:#f3ead7;background-color:#e7e7e4;background-image:url("assets/tammany-hall-bg.PNG");background-position:calc(50% + 9cm) center;background-size:contain;background-repeat:no-repeat;background-attachment:fixed}
+.aboutPage{min-height:100vh;position:relative;color:#f3ead7;background-color:#eadcc9;background-image:url("assets/tammany-hall-bg.PNG");background-position:calc(50% + 9cm) center;background-size:contain;background-repeat:no-repeat;background-attachment:fixed}
 .aboutOverlay{position:absolute;inset:0;background:transparent;pointer-events:none}
 .mobileCover{display:none}
 .aboutScroll{position:relative;z-index:2;transform:translateX(-8.5cm);margin-left:auto;margin-right:12vw;width:min(760px,70vw);min-height:100vh;box-sizing:border-box;padding:14vh 4vw 90px 2vw;line-height:2;font-size:19px;text-shadow:0 2px 10px #000;direction:ltr;text-align:left}
 .aboutScroll>*{direction:ltr}
-.aboutScroll h1{font-size:58px;font-weight:400;text-align:left;margin:0}
+.aboutScroll h1{font-size:58px;font-weight:400;text-align:left;margin:0;color:#8f2525;text-shadow:none}
+.pageSubtitle{margin:2px 0 0;color:#b28a32;font:600 25px/1.5 Georgia,"Times New Roman",serif;text-shadow:none}
+.pageCredit{margin:2px 0 22px;color:#2d241d;font:16px/1.6 Georgia,"Times New Roman",serif;text-shadow:none}
 .mark{width:180px;height:2px;margin:10px auto 34px 0;background:linear-gradient(to right,#d2ae49,rgba(210,174,73,.2),transparent)}
 .sections{display:flex;flex-direction:column;gap:22px;max-width:850px;margin-left:auto}
-.section{padding:15px 20px 17px;border-left:2px solid rgba(210,174,73,.7);background:rgba(0,0,0,.35)}
+.section{padding:15px 20px 17px;border-left:2px solid rgba(178,138,50,.9);background:rgba(45,36,29,.88);border-radius:2px}
 .section h2{font:600 21px/1.7 Tahoma,Arial,sans-serif;text-align:left;margin:0 0 5px;color:#f3ead7}
 .section p{font:16px/1.9 Tahoma,Arial,sans-serif;text-align:left;margin:0 0 10px;color:rgba(243,234,215,.96)}
 .section h3{font:600 17px/1.8 Tahoma,Arial,sans-serif;text-align:left;margin:16px 0 5px;color:#f3ead7}
@@ -40,13 +42,15 @@ body{overflow-x:hidden}
 .aboutControls{position:fixed;z-index:10;top:18px;left:24px;display:flex;gap:14px;align-items:center;font:13px Tahoma,sans-serif;text-shadow:0 2px 8px #000}
 .aboutControls a{color:#f3ead7;background:rgba(0,0,0,.3);border:1px solid rgba(220,195,160,.45);padding:8px 11px;text-decoration:none;cursor:pointer}
 .aboutControls a:hover{color:#d2ae49}
-.footer{position:relative;z-index:3;margin-top:-45px;padding:0 0 12px;text-align:center;font:13px Georgia,"Times New Roman",serif;letter-spacing:.6px;color:rgba(235,220,195,.94);text-shadow:0 1px 5px #000;pointer-events:none}
+.footer{position:relative;z-index:3;margin-top:-45px;padding:0 0 12px;text-align:center;font:14px Georgia,"Times New Roman",serif;letter-spacing:.6px;color:#33271e;text-shadow:none;pointer-events:none}
 @media(max-width:650px){
-.aboutPage{background-image:none;background-attachment:scroll;background-position:center top;background-size:100% auto;background-color:#e7e7e4}
+.aboutPage{background-image:none;background-attachment:scroll;background-position:center top;background-size:100% auto;background-color:#eadcc9}
 .mobileCover{display:block;position:relative;z-index:1;width:100%;margin:0;padding:0;line-height:0}
 .mobileCover img{display:block;width:100%;height:auto;max-width:none;object-fit:contain}
 .aboutScroll{transform:none;margin:0 auto;width:92vw;min-height:0;padding:0 5vw 80px;font-size:16px}
 .aboutScroll h1{font-size:40px}
+.pageSubtitle{font-size:20px}
+.pageCredit{font-size:14px;margin-bottom:18px}
 .aboutControls{left:10px;top:10px;gap:6px}
 .aboutControls a{padding:7px 8px;font-size:12px}
 .section{padding:12px 14px}
@@ -68,6 +72,8 @@ body{overflow-x:hidden}
 <div class="mobileCover"><img src="assets/tammany-hall-bg.PNG" alt="Tammany Hall board game cover"></div>
 <div class="aboutScroll">
 <h1>Tammany Hall</h1>
+<div class="pageSubtitle">Non-Official Solo Mode</div>
+<div class="pageCredit">Solo Mode Design: Hormoz Sane</div>
 <div class="mark"></div>
 <div class="sections">
 <section class="section">
