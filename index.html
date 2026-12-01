@@ -225,6 +225,24 @@ body{overflow-x:hidden}
 
 /* Mobile-only contact layout: navigation stays on the right, form stays on the left. */
 @media(max-width:650px){
+  /* Keep Articles text and links clear of the fixed right-side navigation. */
+  .content:has(.articlesIntro){
+    padding-left:16px;
+    padding-right:125px;
+  }
+  .content:has(.articlesIntro) h2{
+    font-size:34px;
+    max-width:100%;
+  }
+  .content:has(.articlesIntro) .mark{
+    max-width:100%;
+  }
+  .content:has(.articlesIntro) .copy{
+    width:100%;
+    max-width:100%;
+    margin-left:0;
+    overflow-wrap:anywhere;
+  }
   /* Keep Education text clear of the fixed right-side navigation. */
   .content.educationCoursesSection{
     padding-left:16px;
