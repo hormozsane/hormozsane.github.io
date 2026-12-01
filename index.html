@@ -132,6 +132,12 @@ body{overflow-x:hidden}
 .aboutScroll{position:absolute;z-index:2;top:0;bottom:0;right:16vw;width:min(760px,60vw);height:100%;max-height:100vh;overflow-y:auto;overflow-x:hidden;box-sizing:border-box;padding:14vh 4vw 18vh 2vw;line-height:2;font-size:19px;text-shadow:0 2px 10px #000;direction:ltr}
 .aboutScroll>*{direction:rtl}
 .articlesIntro{max-width:850px;margin-left:auto;line-height:2;font-size:18px}
+
+.articlesArtwork{position:relative;width:min(100%,560px);margin:0 auto 34px;background:#21160f;border:1px solid rgba(220,195,160,.48);box-shadow:0 14px 42px #0008;overflow:hidden}
+.articlesArtwork img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center}
+.articlesArtwork figcaption{position:absolute;left:5%;right:5%;bottom:7%;z-index:2;text-align:center;color:#d2ae49;font:600 clamp(13px,2.1vw,18px) Georgia,"Times New Roman",serif;letter-spacing:.35px;text-shadow:0 2px 6px #000;background:rgba(20,15,10,.48);padding:8px 12px;border-radius:2px}
+@media(max-width:650px){.articlesArtwork{width:100%;margin-bottom:26px}.articlesArtwork figcaption{bottom:6%;font-size:13px;padding:7px 8px}}
+
 .articleToggle{display:flex;align-items:center;justify-content:center;gap:18px;width:100%;border:0;border-bottom:1px solid #d2ae4966;background:transparent;color:inherit;cursor:pointer;font-family:inherit;padding:8px 10px;text-align:center}
 .articleToggle:focus-visible{outline:2px solid #d2ae49;outline-offset:4px}
 .articleChevron{color:#d2ae49;font-family:Arial,sans-serif;font-size:28px}
@@ -570,6 +576,10 @@ function articles(){
 return content(
 lang==="en"?"Notes, reflections, and writings on music":"یادداشت‌ها، تأملات و نوشته‌هایی دربارهٔ موسیقی",
 `<div class="articlesIntro">
+<figure class="articlesArtwork">
+<img src="assets/articles-artwork.JPG" alt="Artwork by engineer Job Saneepoor">
+<figcaption>اثر از مهندس Job Saneepoor / Copyright 2026</figcaption>
+</figure>
 <a class="articlesTitle articleToggle articleLink" href="articles/episode-1.html?lang=${lang}">${lang==="en"?"Episode 1 / Take 1 / Here Comes Spring":"اپیزود ۱ / برداشت ۱ / اینک بهار"} <span class="articleChevron">↗</span></a>
 <a class="articlesTitle articleToggle articleLink" href="articles/episode-2.html?lang=${lang}">${lang==="en"?"Can a Regional Traditional Instrument Player Compose Music?":"آیا نوازندهٔ ساز بومی منطقه‌ای می‌تواند آهنگسازی کند؟"} <span class="articleChevron">↗</span></a>
 <a class="articlesTitle articleToggle articleLink" href="articles/episode-3.html?lang=${lang}">${lang==="en"?"Artificial Intelligence, Musical Instruments and Performance":"نقش هوش مصنوعی، ساز و نوازندگی"} <span class="articleChevron">↗</span></a>
