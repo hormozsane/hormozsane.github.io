@@ -262,6 +262,49 @@ body{overflow-x:hidden}
     max-width:100%;
   }
 }
+
+
+/* Selected Audio Works: dedicated photographic background; other sections remain unchanged. */
+.content.audioWorks{
+  isolation:isolate;
+  overflow:hidden;
+  background:#102a24;
+}
+.content.audioWorks::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background-image:linear-gradient(90deg,rgba(8,24,20,.62),rgba(8,24,20,.72)),url("assets/hormoz-sane.JPG");
+  background-size:cover;
+  background-position:center 28%;
+  background-repeat:no-repeat;
+}
+.content.audioWorks h2,.content.audioWorks .mark,.content.audioWorks .copy{
+  position:relative;
+  z-index:1;
+}
+.content.audioWorks .work{
+  padding:18px 20px;
+  background:rgba(7,25,21,.30);
+  border-bottom:1px solid rgba(255,255,255,.28);
+  text-shadow:0 2px 8px rgba(0,0,0,.7);
+}
+.content.audioWorks .work h3{color:#fff7e8}
+.content.audioWorks .workDescription{color:#f3ead7}
+@media(max-width:900px){
+  .content.audioWorks{padding-top:100px;padding-bottom:90px}
+  .content.audioWorks::before{background-position:center 24%}
+}
+@media(max-width:650px){
+  .content.audioWorks{padding-left:7vw;padding-right:18vw}
+  .content.audioWorks h2{font-size:34px;text-align:right}
+  .content.audioWorks .copy{width:100%;max-width:100%;margin-left:0}
+  .content.audioWorks::before{background-position:54% top}
+  .content.audioWorks .work{padding:14px 12px}
+  .content.audioWorks .work h3{font-size:23px}
+}
+
 </style>
 
 <script type="text/javascript">
@@ -493,8 +536,8 @@ ${R}
 </section>`;
 }
 
-function content(title,body){
-return`<section class="content">
+function content(title,body,extraClass=""){
+return`<section class="content ${extraClass}">
 <h2>${title}</h2>
 <div class="mark"></div>
 <div class="copy">${body}</div>
@@ -682,7 +725,7 @@ section==="audio"?content(lang==="en"?"Selected Audio Works":"منتخب برخ�
 ${(lang==="en"?w[7]:w[6])?`<p class="workDescription">${lang==="en"?w[7]:w[6]}</p>`:""}
 ${(w[1]==="Epic Fantasy: Karkas Illusion"||w[1]==="Degarei Nagah"||w[1]==="Somewhat Wavy"||w[1]==="The Alleys of Imagination")?`<button class="play" onclick="play('${w[2]}','${w[1]}',${w[3]},${w[4]},${w[5]})">${playing===w[1]?(lang==="en"?"Playing…":"در حال پخش…"):(lang==="en"?"Play":"پخش")}</button>`:""}
 ${(w[1]==="Epic Fantasy: Karkas Illusion"||w[1]==="Degarei Nagah")?`<button class="play" onclick="purchaseNotice()">${lang==="en"?"Purchase":"خرید"}</button>`:""}
-</article>`).join("")}</div>`):
+</article>`).join("")}</div>`,"audioWorks"):
 section==="education"?education():
 section==="articles"?articles():
 section==="events"?content(lang==="en"?"PERFORMANCES & EVENTS":"اجراها و رویدادها",`
