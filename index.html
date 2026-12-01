@@ -286,6 +286,7 @@ body{overflow-x:hidden}
   background-position:center 28%;
   background-repeat:no-repeat;
   background-attachment:fixed;
+  display:none;
 }
 .content.audioWorks h2,.content.audioWorks .mark,.content.audioWorks .copy{
   position:relative;
@@ -299,28 +300,28 @@ body{overflow-x:hidden}
 }
 .content.audioWorks .work h3{color:#fff7e8}
 .content.audioWorks .workDescription{color:#f3ead7}
-.content.audioWorks .audioWorksPortrait{display:none}
+.content.audioWorks .audioWorksPortrait{
+  display:block;
+  width:100%;
+  max-width:420px;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+  object-position:center;
+  margin:0 auto 30px;
+  border:1px solid rgba(220,195,160,.48);
+  box-shadow:0 14px 42px rgba(0,0,0,.35);
+}
 @media(max-width:900px){
   .content.audioWorks{padding-top:100px;padding-bottom:90px}
   .content.audioWorks::before{background-position:center 24%;background-attachment:scroll}
 }
 @media(max-width:650px){
-  .content.audioWorks{padding-left:7vw;padding-right:18vw}
+  .content.audioWorks{padding-left:16px;padding-right:125px}
   .content.audioWorks h2{font-size:34px;text-align:right}
   .content.audioWorks .copy{width:100%;max-width:100%;margin-left:0}
   .content.audioWorks::before{display:none}
-  .content.audioWorks .audioWorksPortrait{
-    display:block;
-    width:100%;
-    max-width:420px;
-    height:auto;
-    max-height:none;
-    object-fit:contain;
-    object-position:center;
-    margin:0 auto 26px;
-    border:1px solid rgba(220,195,160,.48);
-    box-shadow:0 14px 42px rgba(0,0,0,.35);
-  }
+  .content.audioWorks .audioWorksPortrait{margin-bottom:26px}
   .content.audioWorks .work{padding:14px 12px}
   .content.audioWorks .work h3{font-size:23px}
 }
