@@ -225,6 +225,24 @@ body{overflow-x:hidden}
 
 /* Mobile-only contact layout: navigation stays on the right, form stays on the left. */
 @media(max-width:650px){
+  /* Keep Education text clear of the fixed right-side navigation. */
+  .content.educationCoursesSection{
+    padding-left:16px;
+    padding-right:125px;
+  }
+  .content.educationCoursesSection h2{
+    font-size:34px;
+    max-width:100%;
+  }
+  .content.educationCoursesSection .mark{
+    max-width:100%;
+  }
+  .content.educationCoursesSection .copy{
+    width:100%;
+    max-width:100%;
+    margin-left:0;
+    overflow-wrap:anywhere;
+  }
   .content:has(.contactGrid){
     padding:9vh 118px 90px 16px;
   }
@@ -583,7 +601,7 @@ return content(lang==="en"?"Education":"آموزش",`
 <li>${lang==="en"?"Six-Session Rhythm Studies Course":"دورهٔ شش‌جلسه‌ای ریتم‌شناسی"}</li>
 </ul>
 <p><a href="https://www.instagram.com/setar_hekayat/" target="_blank" rel="noreferrer" style="color:#d2ae49">Instagram: setar_hekayat</a></p>
-`);
+`,"educationCoursesSection");
 }
 
 function articles(){
