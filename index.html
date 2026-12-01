@@ -133,10 +133,10 @@ body{overflow-x:hidden}
 .aboutScroll>*{direction:rtl}
 .articlesIntro{max-width:850px;margin-left:auto;line-height:2;font-size:18px}
 
-.articlesArtwork{position:relative;width:min(100%,560px);margin:0 auto 34px;background:#21160f;border:1px solid rgba(220,195,160,.48);box-shadow:0 14px 42px #0008;overflow:hidden}
+.articlesArtwork{width:min(100%,560px);margin:0 auto 34px;padding:0;background:#21160f;border:1px solid rgba(220,195,160,.48);box-shadow:0 14px 42px #0008;overflow:hidden}
 .articlesArtwork img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center}
-.articlesArtwork figcaption{position:absolute;left:5%;right:5%;bottom:7%;z-index:2;text-align:center;color:#d2ae49;font:600 clamp(13px,2.1vw,18px) Georgia,"Times New Roman",serif;letter-spacing:.35px;text-shadow:0 2px 6px #000;background:rgba(20,15,10,.48);padding:8px 12px;border-radius:2px}
-@media(max-width:650px){.articlesArtwork{width:100%;margin-bottom:26px}.articlesArtwork figcaption{bottom:6%;font-size:13px;padding:7px 8px}}
+.articlesArtwork figcaption{position:static;text-align:center;color:#d2ae49;font:600 clamp(13px,2.1vw,17px) Georgia,"Times New Roman",serif;letter-spacing:.25px;text-shadow:0 1px 3px #000;background:#21160f;padding:12px 10px}
+@media(max-width:650px){.articlesArtwork{width:100%;margin-bottom:26px}.articlesArtwork figcaption{font-size:13px;padding:10px 8px}}
 
 .articleToggle{display:flex;align-items:center;justify-content:center;gap:18px;width:100%;border:0;border-bottom:1px solid #d2ae4966;background:transparent;color:inherit;cursor:pointer;font-family:inherit;padding:8px 10px;text-align:center}
 .articleToggle:focus-visible{outline:2px solid #d2ae49;outline-offset:4px}
@@ -578,7 +578,7 @@ lang==="en"?"Notes, reflections, and writings on music":"یادداشت‌ها،
 `<div class="articlesIntro">
 <figure class="articlesArtwork">
 <img src="assets/articles-artwork.JPG" alt="Artwork by engineer Job Saneepoor">
-<figcaption>اثر از مهندس Job Saneepoor / Copyright 2026</figcaption>
+<figcaption>Artwork by Engineer Job Saneepoor / Copyright 2026</figcaption>
 </figure>
 <a class="articlesTitle articleToggle articleLink" href="articles/episode-1.html?lang=${lang}">${lang==="en"?"Episode 1 / Take 1 / Here Comes Spring":"اپیزود ۱ / برداشت ۱ / اینک بهار"} <span class="articleChevron">↗</span></a>
 <a class="articlesTitle articleToggle articleLink" href="articles/episode-2.html?lang=${lang}">${lang==="en"?"Can a Regional Traditional Instrument Player Compose Music?":"آیا نوازندهٔ ساز بومی منطقه‌ای می‌تواند آهنگسازی کند؟"} <span class="articleChevron">↗</span></a>
